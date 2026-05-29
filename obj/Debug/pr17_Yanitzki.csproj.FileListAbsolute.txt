@@ -1,0 +1,15 @@
+C:\Users\305-6\Desktop\Yanitzki\pr17_Yanitzki\bin\Debug\pr17_Yanitzki.exe.config
+C:\Users\305-6\Desktop\Yanitzki\pr17_Yanitzki\bin\Debug\pr17_Yanitzki.exe
+C:\Users\305-6\Desktop\Yanitzki\pr17_Yanitzki\bin\Debug\pr17_Yanitzki.pdb
+C:\Users\305-6\Desktop\Yanitzki\pr17_Yanitzki\obj\Debug\pr17_Yanitzki.csproj.AssemblyReference.cache
+C:\Users\305-6\Desktop\Yanitzki\pr17_Yanitzki\obj\Debug\MainWindow.g.cs
+C:\Users\305-6\Desktop\Yanitzki\pr17_Yanitzki\obj\Debug\App.g.cs
+C:\Users\305-6\Desktop\Yanitzki\pr17_Yanitzki\obj\Debug\pr17_Yanitzki_MarkupCompile.cache
+C:\Users\305-6\Desktop\Yanitzki\pr17_Yanitzki\obj\Debug\pr17_Yanitzki_MarkupCompile.lref
+C:\Users\305-6\Desktop\Yanitzki\pr17_Yanitzki\obj\Debug\MainWindow.baml
+C:\Users\305-6\Desktop\Yanitzki\pr17_Yanitzki\obj\Debug\pr17_Yanitzki.g.resources
+C:\Users\305-6\Desktop\Yanitzki\pr17_Yanitzki\obj\Debug\pr17_Yanitzki.Properties.Resources.resources
+C:\Users\305-6\Desktop\Yanitzki\pr17_Yanitzki\obj\Debug\pr17_Yanitzki.csproj.GenerateResource.cache
+C:\Users\305-6\Desktop\Yanitzki\pr17_Yanitzki\obj\Debug\pr17_Yanitzki.csproj.CoreCompileInputs.cache
+C:\Users\305-6\Desktop\Yanitzki\pr17_Yanitzki\obj\Debug\pr17_Yanitzki.exe
+C:\Users\305-6\Desktop\Yanitzki\pr17_Yanitzki\obj\Debug\pr17_Yanitzki.pdb

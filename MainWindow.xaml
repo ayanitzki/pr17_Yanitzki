@@ -1,0 +1,43 @@
+﻿<Window x:Class="pr17_Yanitzki.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:pr17_Yanitzki"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="600" Width="900">
+    <DockPanel>
+        <Menu DockPanel.Dock="Top">
+            <MenuItem Header="Задания">
+                <MenuItem Header="Задание 1" Click="MenuItem_Click"/>
+                <MenuItem Header="Задание 2" Click="MenuItem_Click_1"/>
+                <MenuItem Header="Задание 3" Click="MenuItem_Click_2"/>
+                <MenuItem Header="Задание 4" Click="MenuItem_Click_3"/>
+            </MenuItem>
+        </Menu>
+
+        <StackPanel Margin="10">
+
+            <Button Content="Выбрать текстовый файл (для 1 и 4 задания)"
+                    Click="OpenFile_Click" Width="320"/>
+
+            <TextBox Name="FilePathTextBox" 
+                     Height="25" 
+                     Margin="0,5,0,10"
+                     IsReadOnly="True"
+                     Text="Файл не выбран"
+                    />
+
+            <TextBlock Text="Поле ввода данных:" Margin="0,10,0,0"/>
+            <TextBox Name="InputBox" Height="120" AcceptsReturn="True"/>
+
+            <TextBlock Text="Слово для поиска (задание 1):" Margin="0,10,0,0"/>
+            <TextBox Name="WordBox" Height="25"/>
+
+            <TextBlock Text="Результат:" Margin="0,10,0,0"/>
+            <TextBox Name="OutputBox" Height="260"
+                     AcceptsReturn="True"
+                     VerticalScrollBarVisibility="Auto"/>
+        </StackPanel>
+    </DockPanel>
+</Window>
